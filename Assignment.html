@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile & Resume</title>
+  <style>
+    :root{--accent:#4f46e5;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:#111}
+    header{background:linear-gradient(90deg, rgba(79,70,229,0.07), rgba(99,102,241,0.03)); padding:24px}
+    .container{max-width:900px;margin:18px auto;padding:18px}
+    nav{display:flex;gap:12px;align-items:center}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-outline{border:1px solid #e6e6f7;color:var(--accent);background:#fff}
+    .card{background:#fff;border-radius:12px;padding:18px;margin:14px 0;box-shadow:0 6px 18px rgba(16,24,40,0.04)}
+    .profile-grid{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center}
+    img.avatar{width:120px;height:120px;border-radius:12px;object-fit:cover}
+    h1{margin:0;font-size:22px}
+    h2{margin:6px 0;color:var(--muted);font-size:15px}
+    .meta{color:var(--muted);font-size:14px}
+    .section-title{display:flex;justify-content:space-between;align-items:center}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .skill{background:#f3f4ff;padding:6px 10px;border-radius:999px;font-size:13px;color:var(--accent)}
+    .row{display:flex;gap:18px;flex-wrap:wrap}
+    ul{padding-left:18px;margin:8px 0}
+    /* Smooth scrolling */
+    html{scroll-behavior:smooth}
+
+    /* Print-friendly resume (when printing, show only resume section) */
+    @media print{
+      header, nav, .profile-only{display:none}
+      body{margin:0}
+      .resume-only{box-shadow:none}
+    }
+
+    /* Responsive */
+    @media (max-width:640px){
+      .profile-grid{grid-template-columns:1fr;grid-template-rows:auto auto}
+      img.avatar{width:100px;height:100px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="btn btn-primary" href="#profile">Profile</a>
+        <a class="btn btn-outline" href="#resume">Resume</a>
+        <div style="flex:1"></div>
+        <a class="btn" href="#resume" onclick="window.print();return false;">Print Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- PROFILE SECTION -->
+	<u>
+	<h1>Profile</h1>
+	</u>
+    <section id="profile" class="card profile-only">
+      <div class="profile-grid">
+        <img class="avatar" src="C:\Users\Admin\Documents\WEB\img1.jpeg" alt="Avatar" />
+        <div>
+          <h1>Sheetal.A.Lokam</h1>
+          <h2>Computer Science</h2>
+          <p class="meta">📍 Belgaum,India · ✉️ sheetallokam@gmail.com · ☎️ 8904493145</p>
+
+          <div style="margin-top:12px">
+            <strong>About</strong>
+            <p style="margin:6px 0;color:var(--muted)">Passionate about building new projects and also learning new things. Looking for internship opportunities and collaborative projects.</p>
+          </div>
+
+          <div style="margin-top:8px">
+            <strong>Top Skills</strong>
+            <div class="skills">
+			  <span class="skill">HTML</span>
+			  <span class="skill">CSS</span>
+              <span class="skill">JavaScript</span>
+              <span class="skill">Python</span>
+              <span class="skill">MongoDB</span>
+              <span class="skill">MySQL</span>
+              
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <a class="btn btn-primary" href="#resume">View Full Resume</a>
+            <a class="btn" href="#resume" style="margin-left:8px"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME SECTION -->
+    <section id="resume" class="card resume-only">
+      <div class="section-title">
+        <div>
+		<u>
+		
+          <h1>Resume</h1>
+		  </u>
+		 
+          <p class="meta">Sheetal Lokam — Computer Science Student</p>
+        </div>
+        <div>
+          <a class="btn btn-outline" href="#profile">Back to Profile</a>
+        </div>
+      </div>
+
+      <hr style="margin:12px 0;border:none;border-top:1px solid #eee">
+
+      <article>
+	  <u>
+	  <h3>Career Objective</h3>
+	  </u>
+         <p class="meta">To work with an organization where I can learn new skills and increase my abilities for both organizational goals and personal growth. I am motivated to contribute to dynamic projects while continuously evolving my technical and problem-solving skills.</p>
+        <u>
+		<h3>Education</h3>
+		</u>
+		<p class="meta">Passed out 10th from Karnataka Secondary Education Examination Board with 72%.</p>	
+        <p class="meta">Diploma in Computer Science and Engineering - Department of Technical Education, 2021-2024</p>
+        <p class="meta">Bachelor of Technology in Computer Science – VTU University</p>
+        
+<u>
+        <h3 style="margin-top:12px">Experience</h3>
+		</u>
+		<p class="meta">Fresher</p>
+        <div class="row">
+          
+        </div>
+
+<u>
+        <h3 style="margin-top:12px">Skills</h3>
+		</u>
+        <div class="skills" style="margin-top:8px">
+          <span class="skill">HTML/CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React</span>
+          <span class="skill">Node.js</span>
+          <span class="skill">Python</span>
+        
+        </div>
+<u>
+        <h3 style="margin-top:12px">Certifications</h3>
+		</u>
+        <ul>
+          <li>IBM Certificate</li>
+          <li>Infosys Certification</li>
+		  <li>Microsoft Certificate</li>
+        </ul>
+<u>
+        <h3 style="margin-top:12px">Contact</h3>
+		</u>
+        <p class="meta">✉️sheetallokam@gmail.com · ☎️8904493145 · 📍GitHub: <a href="#">github.com/sheetal</a></p>
+
+      </article>
+
+    </section>
+
+  </main>
+
+  <footer style="text-align:center;padding:18px;color:var(--muted)">Made with sections link to each other: <a href="#profile">Profile</a> • <a href="#resume">Resume</a></footer>
+
+  <!-- Small script to optionally deep-link or show/hide sections if you want to adapt this to separate pages -->
+  <script>
+    // Optional: if you want each section to look like a separate "page" you could hide the other
+    function handleHash(){
+      const hash = location.hash || '#profile';
+      document.querySelectorAll('.profile-only, .resume-only').forEach(el => el.style.display = 'block');
+      // keep both visible for web; this is just a hook if you prefer to hide one
+      // if(hash === '#profile') document.querySelector('.resume-only').style.display='none';
+      // if(hash === '#resume') document.querySelector('.profile-only').style.display='none';
+    }
+    window.addEventListener('hashchange', handleHash);
+    handleHash();
+  </script>
+</body>
+</html>
